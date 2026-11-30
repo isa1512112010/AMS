@@ -1,9 +1,9 @@
 :root {
-    --manjericao:#2391FF;
+    --agua:#2391FF;
     --tomate: #FF9A00;
     --massa: #71951E;
     --branco: #fffdf7;
-    --carvao: #fffdf7;
+    --carvao: #141414;
     --espaco: clamp(1rem, 3vw, 2rem);
 }
 
@@ -41,7 +41,7 @@ body {
     display: grid;
     grid-template-columns: auto 1fr;
     align-items: center;
-    gap: var(--manjericao);
+    gap: var(--agua);
     color: var(--branco);
 }
 
@@ -66,7 +66,7 @@ body {
     align-items: center;
     gap: var(--espaco);
     padding: clamp(2rem, 6vw, 5rem) max(var(--espaco), calc((100% - 1100px) / 2));
-    background: var(--manjericao);
+    background: var(--agua);
     color: var(--branco);
     margin-top: -6rem;
     padding-top: calc(clamp(2rem, 6vw, 5rem) + 6rem);
@@ -87,7 +87,7 @@ body {
     radial-gradient(circle at 65% 30%, var(--tomate) 0 7%,     transparent 8%),
     radial-gradient(circle at 50% 62%, var(--tomate) 0 7%,     transparent 8%),  
     radial-gradient(circle at 28% 68%, var(--tomate) 0 4%, transparent 5%),
-    radial-gradient(circle at 72% 66%, var(--manjericao) 0 4% transparent 5%)
+    radial-gradient(circle at 72% 66%, var(--agua) 0 4% transparent 5%)
     radial-gradient(circle at #fff3d6  0 62%, var(--tomate) 63% 82%, var(--massa) 83%);
     box-shadow: 0 0 0 10px var(--massa);
 }
@@ -96,7 +96,7 @@ body {
     font-size: clamp(1.6rem, 4vw, 2.4rem);
     font-weight: 800;
     margin-bottom: 1.5rem;
-    color: var(--manjericao);
+    color: var(--agua);
 }
 
 .cardapio__lista {
@@ -110,13 +110,14 @@ body {
     grid-template-rows: auto 1fr auto;
     gap: 0.5rem;
     padding: 1.25rem;
-    border: 2px solid var(--carvao);
+    border: 2px solid var(--branco);
     border-radius: 12px;
     position: relative;
+    background-color: var(--branco);
 }
 
 .item h3 { font-size: 1.25rem; }
-.preco {font-weight: 800; color: var(--tomate); font-size: 1.2rem; }
+.preco {font-weight: 800; color: var(--carvao); font-size: 1.2rem; }
 
 .item--destaque {
     grid-column: span 2;
@@ -156,7 +157,7 @@ body {
     border-radius: 12px;
     font-weight: 700;
     color: var(--branco);
-    background: var(--manjericao);
+    background: var(--agua);
 }
 
 foto:nth-child(2) {background: var(--tomate);}
@@ -229,3 +230,4 @@ a:focus-visible {outline: 3px solid var(--massa); outline-offset: 3px;}
     .hero{grid-template-columns: 1fr;}
     .hero__pizza {width: min(70%, 280px);justify-self: center;}
 }
+
